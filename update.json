@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/FBI0101/GalaxyZona/main/GalaxyZona.apk",
-  "notes": "🏰 Galaxy Zona v1.1.1: construir no mapa todo (20x20), cadastro sem o teclado cobrir, tempo em cima da obra e construtor abaixo dos diamantes",
-  "versionCode": 49,
-  "versionName": "1.1.1"
+  "notes": "🏰 Galaxy Zona v1.1.3: tela cheia de resultado no final da batalha — estrelas, dano total, faixa Vitória/Derrota, saque, tropas usadas e botão Voltar",
+  "versionCode": 51,
+  "versionName": "1.1.3"
 }
