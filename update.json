@@ -1,1 +1,6 @@
-{"apkUrl": "https://raw.githubusercontent.com/FBI0101/GalaxyZona/main/GalaxyZona.apk", "notes": "🛒 Galaxy Zona v0.9.7: Loja igual o print — grade de cards com foto do prédio, nome, custo e tempo, abas Defesas/Recursos/Exército/Muros e barras de Ouro, Elixir e Diamantes no topo", "versionCode": 35, "versionName": "0.9.7"}
+{
+  "apkUrl": "https://raw.githubusercontent.com/FBI0101/GalaxyZona/main/GalaxyZona.apk",
+  "notes": "🏰 Galaxy Zona v1.0.1: construções como foto na vila",
+  "versionCode": 39,
+  "versionName": "1.0.1"
+}
