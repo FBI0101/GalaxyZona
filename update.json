@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/FBI0101/GalaxyZona/main/GalaxyZona.apk",
-  "notes": "💬 Galaxy Zona v1.0.9: chat menor sem cobrir ATACAR nem o nome, zoom bem maior e fica, volta afastando, objetos movem até a borda",
-  "versionCode": 47,
-  "versionName": "1.0.9"
+  "notes": "🏰 Galaxy Zona v1.1.0: muro vai até as bordas laterais, passear com zoom de verdade e campo do chat visível acima do teclado",
+  "versionCode": 48,
+  "versionName": "1.1.0"
 }
