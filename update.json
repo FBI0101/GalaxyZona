@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/FBI0101/GalaxyZona/main/GalaxyZona.apk",
-  "notes": "🎵 Galaxy Zona v1.0.5: som na abertura, música de fundo em loop e botão 🔊/🔇 (respeita o silencioso)",
-  "versionCode": 43,
-  "versionName": "1.0.5"
+  "notes": "💬 Galaxy Zona v1.0.7: ID público único na conta (copiável), pesquisar amigo por #ID e chat global no botão da esquerda — toca no nome pra adicionar amigo",
+  "versionCode": 45,
+  "versionName": "1.0.7"
 }
