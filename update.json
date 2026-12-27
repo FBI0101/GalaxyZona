@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/FBI0101/GalaxyZona/main/GalaxyZona.apk",
-  "notes": "🏰 Galaxy Zona v1.1.0: muro vai até as bordas laterais, passear com zoom de verdade e campo do chat visível acima do teclado",
-  "versionCode": 48,
-  "versionName": "1.1.0"
+  "notes": "🏰 Galaxy Zona v1.1.1: construir no mapa todo (20x20), cadastro sem o teclado cobrir, tempo em cima da obra e construtor abaixo dos diamantes",
+  "versionCode": 49,
+  "versionName": "1.1.1"
 }
